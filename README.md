@@ -82,7 +82,7 @@ Set `GHIDRA_INSTALL_DIR` and run:
 or:
 
 ```bash
-GHIDRA_INSTALL_DIR=/path/to/ghidra_12.1.4_PUBLIC ./gradlew buildExtension
+GHIDRA_INSTALL_DIR=/path/to/ghidra_12.2_PUBLIC ./gradlew buildExtension
 ```
 
 The resulting extension zip is placed in `dist/` by Ghidra's extension build system.
